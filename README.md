@@ -1,1 +1,1 @@
-# EduManagepo!
+# EduManagepoo
